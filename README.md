@@ -1,0 +1,1 @@
+# papermc_downloads_api_v3
