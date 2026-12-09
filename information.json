@@ -1,10 +1,12 @@
 {
-    "id_name": "papermc_downloads_api_v3",
-    "name": "PaperMC Downloads API",
-    "version": 1,
+    "id": "papermc_downloads_api_v3",
+    "version": "1.2.0",
     "author": "tom",
-    "description": "PaperMC downloads api v3 (fill)",
-    "dependencies": {
-        "settings": 3
-    }
+    "name": "PaperMC Downloads API",
+    "dependencies": [],
+    "minCliVersion": "2.6.0",
+    "minPhpVersion": "8.3.0",
+    "operatingSystems": [],
+    "architectures": [],
+    "description": "PaperMC downloads api v3 (fill)"
 }
